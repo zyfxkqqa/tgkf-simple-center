@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+tgkf.db
+*.db-shm
+*.db-wal
+logs/
+probe*.db
+probe*.db-journal
+write_test.txt
